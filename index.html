@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Srinivas Bhogavalli</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Srinivas Bhogavalli is a software developer in Houston working in .NET, Python and Azure, with experience in healthcare and banking systems, published research and journal reviewing.">
+<link rel="canonical" href="https://gitshrini.github.io/">
+<meta property="og:title" content="Srinivas Bhogavalli">
+<meta property="og:description" content="Software Developer. .NET, Python and Azure.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://gitshrini.github.io/">
+<meta property="og:image" content="https://gitshrini.github.io/headshot.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#13233c);--page:light-dark(#dfe8f6,#081222);--ink:light-dark(#0e2142,#eef3fa);--soft:light-dark(#4b5b75,#aab9d0);--line:light-dark(#d5deec,#2a3c59);--field:light-dark(#eff4fb,#1b2e4b);--blue:light-dark(#1b55e2,#85adff);--dark:#0d1f45}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:radial-gradient(70vw 60vw at 100% -10vw,light-dark(#a9c6fd,#17387a),transparent 70%) no-repeat,radial-gradient(60vw 60vw at -10vw 60vw,light-dark(#c4ecf0,#0f3a4a),transparent 70%) no-repeat,var(--page);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(38px,5.2vw,68px);font-weight:800;letter-spacing:-.04em;line-height:1.02}
+h2{font-size:clamp(30px,3.8vw,46px);font-weight:700;letter-spacing:-.03em}
+h3{font-size:20px;font-weight:700;letter-spacing:-.01em;line-height:1.3}
+h4{font-size:17px;font-weight:700}
+p{max-width:64ch}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{text-decoration-thickness:3px;text-decoration-color:currentColor}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.night :focus-visible{outline-color:#fff}
+.small{font-size:15px}.soft{color:var(--soft)}
+.band{padding:clamp(28px,4vw,56px);border-radius:28px;background:var(--bg);margin:16px auto 0;width:min(1320px,100% - 32px)}
+.in{margin:auto}
+.field{background:var(--field)}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border:0;border-radius:999px;background:#1b55e2;color:#fff;font:700 16px/1.2 Manrope,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#103fb4}
+.links{display:flex;flex-wrap:wrap;gap:0 24px;font-weight:600}
+.links a{display:inline-flex;align-items:center;min-height:44px}
+
+nav{position:sticky;top:12px;z-index:5;width:min(1320px,100% - 32px);margin:12px auto 0;background:var(--bg);border-radius:999px;box-shadow:0 6px 24px #0d1f4524;padding:6px 6px 6px 26px}
+nav .in{display:flex;align-items:center;gap:26px;font-weight:600;font-size:16px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;white-space:nowrap}
+nav .me{font-weight:800;margin-right:auto;letter-spacing:-.02em;font-size:18px}
+nav .btn{padding:0 18px}
+
+.hero{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;width:min(1320px,100% - 32px);margin:16px auto 0}
+.hero>*{border-radius:28px;overflow:hidden;position:relative}
+.pic{grid-column:span 4;grid-row:span 2;min-height:560px}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:48% 20%}
+.say{grid-column:span 8;background:var(--dark);color:#fff;display:grid;gap:18px;align-content:center;padding:clamp(28px,3.6vw,52px)}
+.say>*{position:relative}
+.say .arcs{--d:clamp(170px,27vw,350px);position:absolute;right:calc(var(--d)/-2);bottom:calc(var(--d)/-2);width:var(--d);height:var(--d)}
+.say .lead{font-size:clamp(20px,2vw,26px);font-weight:600;line-height:1.3;letter-spacing:-.015em}
+.say p{max-width:54ch}
+.act{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;margin-top:4px}
+.tile{grid-column:span 2;padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:20px;background:var(--bg);font-weight:600;line-height:1.35;font-size:16px;min-height:170px}
+.tile b{font-size:clamp(38px,4.2vw,58px);font-weight:800;letter-spacing:-.05em;line-height:1}
+.tile .word{font-size:clamp(28px,2.7vw,37px);line-height:1.35}
+.years{background:#1b55e2;color:#fff}
+.cyan{background:light-dark(#bdeaf0,#155463)}
+.night{background:var(--dark);color:#fff}
+.night .soft{color:#b9c7dc}
+.facts b{display:block;font-size:clamp(34px,4vw,52px);font-weight:800;letter-spacing:-.04em;line-height:1.05;margin-bottom:8px}
+
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 64px;align-items:end}
+.pick{margin-top:32px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,9fr);gap:20px}
+fieldset{border:0;margin:0;padding:0;display:grid;gap:6px;align-content:start;position:relative}
+legend{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.pick input{position:absolute;opacity:0;width:1px;height:1px}
+.pick label{display:flex;align-items:center;min-height:54px;padding:8px 22px;border-radius:16px;font-size:18px;cursor:pointer}
+.pick label:hover{background:var(--field)}
+.pick input:checked+label{background:#1b55e2;color:#fff}
+.pick input:focus-visible+label{outline:3px solid var(--blue);outline-offset:3px}
+.show{background:var(--field);border-radius:20px;padding:clamp(24px,3.4vw,46px);display:grid}
+.show article{grid-area:1/1;visibility:hidden;display:grid;gap:32px;align-content:space-between}
+.show h3{font-size:clamp(24px,2.7vw,36px);letter-spacing:-.03em;line-height:1.2;max-width:24em}
+.show article>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
+.show h4{color:var(--soft);font-size:16px;margin-bottom:10px}
+.show li{padding:9px 0;border-top:1px solid var(--line);font-weight:600}
+.proof{display:grid;gap:10px;justify-items:start}
+.proof a{display:inline-flex;align-items:center;min-height:46px;padding:8px 18px;border-radius:16px;background:var(--bg);font-weight:700;line-height:1.3;text-decoration:none}
+.proof a:hover{background:#1b55e2;color:#fff}
+.pick:has(#n0:checked) .p0{visibility:visible}.pick:has(#n1:checked) .p1{visibility:visible}.pick:has(#n2:checked) .p2{visibility:visible}.pick:has(#n3:checked) .p3{visibility:visible}.pick:has(#n4:checked) .p4{visibility:visible}.pick:has(#n5:checked) .p5{visibility:visible}
+.jobs{margin-top:44px}
+.job{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:10px 40px;padding:32px 0;border-top:1px solid var(--line)}
+.when{font-weight:800;font-size:22px;letter-spacing:-.02em;line-height:1.25}
+.job h3{font-size:23px}
+.job h3+p{margin-bottom:10px}.job p+h3{margin-top:18px}
+.client{margin-top:22px}
+.client ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 40px;margin-top:14px}
+.client li{border-left:3px solid var(--blue);padding-left:16px}
+
+.skills{margin-top:44px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 64px}
+.skills dt{font-weight:700;font-size:18px;margin-bottom:12px}
+.skills ul{display:flex;flex-wrap:wrap;gap:8px}
+.skills li{border-radius:6px;background:var(--bg);border:1px solid var(--line);padding:5px 12px;font-size:15px;font-weight:600}
+.skills p{margin-top:10px}
+
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 64px;margin-top:44px}
+.two article{display:grid;gap:10px;align-content:start;border-top:1px solid currentColor;padding-top:20px}
+.rev{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px 72px;align-items:start}
+.rev>div{display:grid;gap:16px}
+.bars li{display:grid;grid-template-columns:minmax(0,1fr) 2.2em;gap:6px 12px;align-items:end;font-weight:600}
+.bars li+li{margin-top:18px}
+.bars b{text-align:right;font-variant-numeric:tabular-nums}
+.bars i{grid-column:1/-1;height:10px;background:var(--blue)}
+
+footer.band{margin-bottom:16px}
+footer .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px 72px;align-items:start}
+footer h2+p{margin:16px 0}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px}
+label{display:grid;gap:6px;font-weight:700}
+.wide,#sent{grid-column:1/-1}
+form input,textarea{width:100%;font:500 17px/1.5 Manrope,system-ui,sans-serif;color:#fff;background:#0c1d38;border:1px solid #7d93b3;border-radius:8px;padding:11px 14px}
+textarea{resize:vertical;display:block}
+footer .btn{background:#fff;color:#0d1f45}
+footer .btn:hover{background:#d5e4ff}
+.note{font-size:15px;color:#b9c7dc;margin-top:12px}
+#sent{display:none;background:#fff;color:#0d1f45;padding:12px 16px;border-radius:8px;font-weight:700}
+#sent:target{display:block}
+
+@media(max-width:1000px){nav .sec{display:none}.pic{grid-column:span 5;min-height:420px;grid-row:auto}.say{grid-column:span 7}.say h1{font-size:clamp(34px,5vw,46px)}.tile{grid-column:span 3}.pick{grid-template-columns:minmax(0,1fr)}fieldset{grid-template-columns:repeat(3,minmax(0,1fr))}.pick label{background:var(--field);font-size:16px;padding:8px 16px;line-height:1.25}}
+@media(max-width:760px){.top,.job,.two,.rev,.skills,footer .in,.client ul{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.hero,.band,nav{width:calc(100% - 20px)}.hero{gap:10px}.band{padding:30px 20px;margin-top:10px;border-radius:22px}.hero>*{border-radius:22px}.pic,.say{grid-column:1/-1}.pic{min-height:min(92vw,380px)}.tile{grid-column:span 6;min-height:140px;padding:18px}nav{padding-left:18px}fieldset{grid-template-columns:repeat(2,minmax(0,1fr))}.show{padding:22px 18px}.show article>div,form{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav,form,.act,fieldset{display:none}.show article{grid-area:auto;visibility:visible}.band{padding:18px 0}.night{background:none;color:#000}}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><div class="in">
+  <a class="me" href="#top">Srinivas Bhogavalli</a>
+  <a class="sec" href="#fit">Pick a challenge</a><a class="sec" href="#experience">Experience</a><a class="sec" href="#skills">Skills</a><a class="sec" href="#research">Research</a><a class="sec" href="#code">Open source</a>
+  <a class="btn" href="#contact">Contact me</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="pic"><img src="headshot.jpg" width="900" height="900" alt="Srinivas Bhogavalli"></div>
+  <div class="say">
+    <svg class="arcs" viewBox="0 0 440 440" aria-hidden="true" fill="none" stroke-width="34"><circle cx="220" cy="220" r="200" stroke="#17336b"/><circle cx="220" cy="220" r="150" stroke="#1b55e2"/><circle cx="220" cy="220" r="100" stroke="#5cc7d6"/></svg>
+    <h1>Srinivas Bhogavalli</h1>
+    <p class="lead">Software Developer: .NET, Python and Azure</p>
+    <p>I design and build web applications, APIs and cloud services for healthcare and financial services. Published author and journal reviewer, based in Houston, Texas.</p>
+    <div class="act"><a class="btn" href="#fit">Pick a challenge</a>
+      <div class="links"><a href="https://www.linkedin.com/in/bhogavallisrinivas/">LinkedIn</a><a href="https://github.com/gitshrini">GitHub</a><a href="https://orcid.org/0009-0004-1792-889X">ORCID</a><a href="https://scholar.google.com/citations?user=HxmF_A0AAAAJ&amp;hl=en">Google Scholar</a></div></div>
+  </div>
+  <p class="tile years"><b>15+</b>years in software</p>
+  <p class="tile"><b><!--reviews-->53<!--/reviews--></b>manuscript reviews listed on ORCID</p>
+  <p class="tile cyan"><b><!--papers-->4<!--/papers--></b>published research papers</p>
+  <p class="tile"><b class="word">Senior Member</b>of IEEE, since 2025</p>
+</header>
+
+<main>
+<section class="band" id="fit"><div class="in">
+  <div class="top"><h2>Pick a challenge, see my proof</h2><p class="soft">Choose one to see what I bring to it, and where you can check it for yourself.</p></div>
+  <div class="pick"><fieldset><legend>Choose a challenge</legend>
+      <input type="radio" name="need" id="n0" checked><label for="n0">Build a .NET application</label>
+      <input type="radio" name="need" id="n1"><label for="n1">Connect systems on Azure</label>
+      <input type="radio" name="need" id="n2"><label for="n2">Get data where it is needed</label>
+      <input type="radio" name="need" id="n3"><label for="n3">Build with Python</label>
+      <input type="radio" name="need" id="n4"><label for="n4">Use AI in software teams</label>
+      <input type="radio" name="need" id="n5"><label for="n5">Review designs and code</label>
+  </fieldset><div class="show">
+    <article class="p0"><h3>I build web applications, APIs and microservices in C# and .NET, from the first requirement to production support.</h3><div><div><h4>What I bring</h4><ul><li>In .NET services since 2016</li><li>Healthcare and banking systems</li><li>SQL Server, Entity Framework and React</li></ul></div><div><h4>See for yourself</h4><p class="proof"><a href="https://www.nuget.org/packages/SignedBots">SignedBots on NuGet</a><a href="https://github.com/AzureAD/microsoft-identity-web/pull/4180">Proposed change to Microsoft.Identity.Web</a></p></div></div></article>
+    <article class="p1"><h3>I connect systems that were never designed to talk to each other, and keep the connection secure.</h3><div><div><h4>What I bring</h4><ul><li>Azure Functions, Service Bus and Logic Apps</li><li>Wrapper services for third-party APIs</li><li>OAuth and Key Vault</li></ul></div><div><h4>See for yourself</h4><p class="proof"><a href="https://github.com/AzureAD/microsoft-identity-web/pull/4180">Proposed change to Microsoft.Identity.Web</a><a href="#experience">Experience</a></p></div></div></article>
+    <article class="p2"><h3>I move data from many sources into one place, and make sure applications can read it quickly.</h3><div><div><h4>What I bring</h4><ul><li>Azure Data Factory pipelines</li><li>Stored procedures, views and query tuning</li><li>Exposure to Databricks and Snowflake</li></ul></div><div><h4>See for yourself</h4><p class="proof"><a href="#experience">Experience</a><a href="#skills">Data skills</a></p></div></div></article>
+    <article class="p3"><h3>I publish Python that other developers can install and use with the web framework they already have.</h3><div><div><h4>What I bring</h4><ul><li>Open source package on PyPI</li><li>Works with FastAPI, Django and Flask</li><li>Passes the same test cases as the .NET version</li></ul></div><div><h4>See for yourself</h4><p class="proof"><a href="https://pypi.org/project/signedbots/">SignedBots on PyPI</a><a href="https://github.com/gitshrini/SignedBots">Source on GitHub</a></p></div></div></article>
+    <article class="p4"><h3>I research how language models can find design flaws, sort bugs, estimate work and keep code healthy.</h3><div><div><h4>What I bring</h4><ul><li>Published at IEEE and AIBThings conferences</li><li>First author on two papers</li><li>Model Context Protocol (MCP)</li></ul></div><div><h4>See for yourself</h4><p class="proof"><a href="#research">Published papers</a><a href="https://github.com/modelcontextprotocol/csharp-sdk/pull/2138">Proposed guide for the MCP C# SDK</a></p></div></div></article>
+    <article class="p5"><h3>I review designs, code and research, and help other engineers do their best work.</h3><div><div><h4>What I bring</h4><ul><li>Architecture and code reviews</li><li>Technical design documents and mentoring</li><li>Manuscript reviews for IEEE, ACM, Elsevier and Springer</li></ul></div><div><h4>See for yourself</h4><p class="proof"><a href="#reviewing">Journals I review for</a><a href="https://orcid.org/0009-0004-1792-889X">ORCID record</a></p></div></div></article>
+  </div></div>
+</div></section>
+
+<section class="band field" id="experience"><div class="in">
+  <h2>Experience</h2>
+  <ol class="jobs">
+    <li class="job"><div class="when">April 2016 to today</div>
+      <div><h3>Software Developer, MSR Technology Group</h3>
+        <p class="soft">Formerly Kensington Information Group, which merged into MSR Technology Group in 2025</p>
+        <div class="client"><h4>Client: US Anesthesia Partners, Houston, Texas</h4><p class="soft small">March 2017 to today</p>
+        <ul>
+          <li>Design and build web applications, APIs and microservices in C# and .NET, from requirements and technical design through to production.</li>
+          <li>Build event-driven processing with Azure Functions and Service Bus, and secure services with OAuth and Key Vault.</li>
+          <li>Create wrapper services so internal applications use third-party APIs through one consistent interface.</li>
+          <li>Write the SQL Server data layer with stored procedures, views, indexes and Entity Framework, and build front ends with React and JavaScript.</li>
+          <li>Set up build and release pipelines with Azure DevOps, Jenkins and Docker, and trace production issues with Application Insights.</li>
+          <li>Take part in architecture and code reviews, write technical design documents and mentor other engineers.</li>
+          <li>Earlier, created the C# and Selenium test automation framework and trained team members to use it.</li>
+        </ul></div>
+        <div class="client"><h4>Client: Umpqua Bank, Portland, Oregon</h4><p class="soft small">April 2016 to March 2017</p>
+        <ul>
+          <li>Built SOAP and REST services in C# and .NET for banking applications.</li>
+          <li>Automated API and regression tests, supported Jenkins releases and helped find the root causes of production issues.</li>
+        </ul></div></div></li>
+    <li class="job"><div class="when">2014 to 2015</div><div><h3>Quality Analyst, Black Knight Financial Services</h3><p class="soft">Hyderabad, India. December 2014 to December 2015</p><p>Built and deployed WCF services for mortgage business logic, added a web interface to tracking software with jQuery and REST, and wrote unit tests in C#.</p></div></li>
+    <li class="job"><div class="when">2013 to 2014</div><div><h3>Officer, Quality Analyst, Karvy Computershare</h3><p class="soft">Hyderabad, India. March 2013 to December 2014</p><p>Worked with the client on requirements, design, development and testing of SharePoint and WCF applications.</p></div></li>
+    <li class="job"><div class="when">2010 to 2013</div><div><h3>QA Analyst, Xenonsys</h3><p class="soft">Hyderabad, India. October 2010 to March 2013</p><p>Wrote NUnit tests for the modules of an access control application, and supported its rollout and maintenance.</p></div></li>
+    <li class="job"><div class="when">Education</div><div><h3>MBA, Andhra University</h3><p class="soft">2010</p><h3>B.Sc. in Computer Science, Andhra University</h3><p class="soft">2007</p></div></li>
+  </ol>
+</div></section>
+
+<section class="band" id="skills"><div class="in">
+  <h2>Technical skills</h2>
+  <dl class="skills">
+    <div><dt>Languages</dt><dd><ul><li>C#</li><li>Python</li><li>T-SQL</li><li>JavaScript</li><li>TypeScript</li><li>Java</li></ul></dd></div>
+    <div><dt>.NET</dt><dd><ul><li>.NET Core</li><li>.NET Framework</li><li>ASP.NET MVC</li><li>Web API</li><li>WCF</li><li>Entity Framework</li><li>LINQ</li></ul></dd></div>
+    <div><dt>Azure</dt><dd><ul><li>Data Factory</li><li>Logic Apps</li><li>Functions</li><li>Durable Functions</li><li>API Management</li><li>Service Bus</li><li>Web Apps</li><li>Key Vault</li><li>Blob Storage</li><li>Application Insights</li></ul></dd></div>
+    <div><dt>Architecture and APIs</dt><dd><ul><li>Microservices</li><li>REST</li><li>SOAP</li><li>event-driven messaging</li><li>OAuth</li><li>SAML</li><li>Swagger</li><li>design patterns</li></ul></dd></div>
+    <div><dt>Data</dt><dd><ul><li>SQL Server</li><li>Azure SQL</li><li>Cosmos DB</li><li>Oracle</li><li>MySQL</li><li>stored procedures</li><li>query tuning</li><li>data pipelines</li></ul><p class="small soft">Exposure to Databricks and Snowflake</p></dd></div>
+    <div><dt>Front end</dt><dd><ul><li>React</li><li>Angular</li><li>jQuery</li><li>HTML</li><li>CSS</li></ul></dd></div>
+    <div><dt>DevOps</dt><dd><ul><li>Azure DevOps</li><li>GitHub Actions</li><li>Jenkins</li><li>Docker</li><li>Git</li><li>Bicep</li><li>build and release pipelines</li></ul></dd></div>
+    <div><dt>AI</dt><dd><ul><li>Large language models for software engineering</li><li>Model Context Protocol (MCP)</li><li>AI-assisted development</li></ul></dd></div>
+    <div><dt>AWS</dt><dd><ul><li>Lambda</li><li>ECS</li><li>Step Functions</li><li>S3</li><li>CloudWatch</li></ul></dd></div>
+    <div><dt>Healthcare</dt><dd><ul><li>Revenue cycle</li><li>medical billing data</li><li>provider scheduling</li><li>HL7 and FHIR</li></ul></dd></div>
+    <div><dt>Testing</dt><dd><ul><li>NUnit</li><li>Selenium</li><li>SpecFlow</li><li>Postman</li><li>SoapUI</li></ul></dd></div>
+  </dl>
+</div></section>
+
+<section class="band night" id="research"><div class="in">
+  <div class="top"><h2>Research on language models in software engineering</h2>
+  <p class="soft">My papers look at how language models can help teams keep code healthy, find design flaws, sort bugs and estimate work. They have <a href="https://scholar.google.com/citations?user=HxmF_A0AAAAJ&amp;hl=en">4 citations on Google Scholar</a>, as of December 2026.</p></div>
+  <div class="two">
+    <article><h3><a href="https://doi.org/10.1109/IEMCON67450.2025.11381048">CodeClarity: A Framework for Monitoring Code Quality Erosion with LLMs</a></h3>
+      <p class="small"><strong>S. Bhogavalli</strong>, R. Sonani, H. Yalamancheli, B. A. Brahmandam</p><p class="small soft">IEEE IEMCON 2025, Berkeley</p><p class="small cite">Cited by 1</p></article>
+    <article><h3><a href="https://doi.org/10.1109/IEMCON67450.2025.11381148">ArchCrafter: Leveraging LLMs to Scan and Interpretable Software Architecture Flaws</a></h3>
+      <p class="small"><strong>S. Bhogavalli</strong>, R. Sonani, N. Goel, V. Velugubantla, A. Panchal</p><p class="small soft">IEEE IEMCON 2025, Berkeley</p></article>
+    <article><h3><a href="https://doi.org/10.1109/AIBThings66987.2025.11296163">Integrating LLMs for Automated Bug Triaging and Root Cause Localization in Software Systems</a></h3>
+      <p class="small">P. Pisal, P. Jalan, S. R. Chigurupati, C. Puligundla, <strong>S. Bhogavalli</strong></p><p class="small soft">AIBThings 2025, Mt Pleasant, Michigan</p><p class="small cite">Cited by 2</p></article>
+    <article><h3><a href="https://doi.org/10.1109/AIBThings66987.2025.11296255">SPX: A Novel LLM-Based Framework for Explaining and Estimating User Story Points</a></h3>
+      <p class="small">A. Jadhav, C. Puligundla, S. R. Chigurupati, P. Jalan, <strong>S. Bhogavalli</strong></p><p class="small soft">AIBThings 2025, Mt Pleasant, Michigan</p><p class="small cite">Cited by 1</p></article>
+    <!--new-papers--><!--/new-papers-->
+  </div>
+</div></section>
+
+<section class="band" id="reviewing"><div class="in rev">
+  <div>
+    <h2>Reviewing for <!--journals-->seven journals<!--/journals--></h2>
+    <p>I review manuscripts for IEEE, ACM, Elsevier and Springer titles.</p>
+    <p class="soft small">Counts are from my <a href="https://orcid.org/0009-0004-1792-889X">ORCID record</a>, <!--asof-->December 2026<!--/asof-->.</p>
+  </div>
+  <ul class="bars">
+<!--bars-->
+    <li>IEEE Transactions on Services Computing<b>20</b><i style="width:100%"></i></li>
+    <li>ACM Computing Surveys<b>10</b><i style="width:50%"></i></li>
+    <li>Data in Brief<b>8</b><i style="width:40%"></i></li>
+    <li>International Journal of System Assurance Engineering and Management<b>7</b><i style="width:35%"></i></li>
+    <li>MethodsX<b>5</b><i style="width:25%"></i></li>
+    <li>IEEE Access<b>2</b><i style="width:10%"></i></li>
+    <li>IEEE Transactions on Cloud Computing<b>1</b><i style="width:5%"></i></li>
+<!--/bars-->
+  </ul>
+</div></section>
+
+<section class="band field" id="code"><div class="in">
+  <h2>Open source</h2>
+  <div class="two">
+    <article><h3><a href="https://github.com/gitshrini/SignedBots">SignedBots</a></h3>
+      <p>Tells a website which bot sent a request by checking the signature on it. It follows the Web Bot Auth draft standard, with .NET and Python versions that pass the same test cases. The Python package works with FastAPI, Django and Flask.</p>
+      <p class="small"><a href="https://www.nuget.org/packages/SignedBots">NuGet</a> &nbsp; <a href="https://pypi.org/project/signedbots/">PyPI</a></p></article>
+    <article><h3>Proposed changes to other projects</h3>
+      <p><a href="https://github.com/AzureAD/microsoft-identity-web/pull/4180">Microsoft.Identity.Web</a>: register several downstream APIs from options built in code.</p>
+      <p><a href="https://github.com/modelcontextprotocol/csharp-sdk/pull/2138">Model Context Protocol C# SDK</a>: a guide and tested sample for adding MCP to an app that already has sign-in.</p>
+      <p class="small soft">Both are open and waiting for review.</p></article>
+  </div>
+</div></section>
+</main>
+
+<footer class="band night" id="contact"><div class="in">
+  <div><h2>Get in touch</h2><p>Send me a note about engineering work, reviewing or research, or find me on LinkedIn.</p><p class="soft">Senior Member of IEEE and member of ACM.</p>
+    <div class="links"><a href="https://www.linkedin.com/in/bhogavallisrinivas/">LinkedIn</a><a href="https://github.com/gitshrini">GitHub</a></div></div>
+  <form action="https://api.web3forms.com/submit" method="POST">
+    <p id="sent" role="status">Thank you. Your message has been sent.</p>
+    <input type="hidden" name="access_key" value="88fdc583-ef49-4909-8387-fb701896c13d">
+    <input type="hidden" name="subject" value="New message from your profile site">
+    <input type="hidden" name="redirect" value="https://gitshrini.github.io/#sent">
+    <input type="checkbox" name="botcheck" hidden tabindex="-1" autocomplete="off">
+    <label>Name<input name="name" autocomplete="name" maxlength="100" required></label>
+    <label>Email<input type="email" name="email" autocomplete="email" maxlength="200" required></label>
+    <label class="wide">Message<textarea name="message" rows="5" maxlength="4000" required></textarea></label>
+    <div class="wide"><button class="btn" type="submit">Send message</button><p class="note">Your details are used only to reply to you. Messages are delivered by Web3Forms.</p></div>
+  </form>
+</div></footer>
+<script data-goatcounter="https://gitshrini.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

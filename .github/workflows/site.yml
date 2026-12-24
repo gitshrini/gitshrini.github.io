@@ -1,0 +1,44 @@
+name: Site
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 12 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Refresh from ORCID
+        if: github.event_name != 'push'
+        run: |
+          python3 scripts/update_profile.py
+          if ! git diff --quiet index.html; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh papers and review counts" index.html
+            git push
+          fi
+
+      - name: Collect site files
+        run: mkdir _site && cp index.html headshot.jpg _site/
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+      - id: deploy
+        uses: actions/deploy-pages@v4
